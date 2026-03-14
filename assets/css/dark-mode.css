@@ -1,0 +1,10 @@
+.is-dark-mode {
+	--wp--preset--color--base: #121212;
+	--wp--preset--color--contrast: #E0E0E0;
+	--wp--preset--color--accent-2: #A0A0A0;
+	--wp--preset--color--accent-3: #333333;
+	--wp--preset--color--accent-4: #1E1E1E;
+	--wp--preset--color--accent-5: #1A1A1A;
+	--wp--preset--color--accent-7: #F5F2EC;
+	--wp--preset--color--accent-8: #888888;
+}

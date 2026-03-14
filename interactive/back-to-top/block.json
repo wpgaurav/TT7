@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "twentytwentyseven/back-to-top",
+  "title": "Back to Top",
+  "category": "theme",
+  "description": "A floating button that scrolls the page back to the top.",
+  "textdomain": "twentytwentyseven",
+  "supports": {
+    "interactivity": true,
+    "inserter": false
+  },
+  "viewScriptModule": "file:./view.js",
+  "render": "file:./render.php"
+}

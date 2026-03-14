@@ -1,0 +1,17 @@
+.wp-block-list.is-style-checkmark {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.wp-block-list.is-style-checkmark li {
+	padding-inline-start: 1.75em;
+	position: relative;
+}
+
+.wp-block-list.is-style-checkmark li::before {
+	content: "\2713";
+	color: var(--wp--preset--color--accent-1);
+	font-weight: 700;
+	position: absolute;
+	inset-inline-start: 0;
+}

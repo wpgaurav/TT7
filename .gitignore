@@ -1,1 +1,6 @@
 *.md
+*.pen
+node_modules/
+vendor/
+interactive/*/build/
+.wp-env-home/

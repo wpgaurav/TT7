@@ -1,0 +1,167 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Neon Noir",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#FFF8F0",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#1A1918",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#00FF88",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#6D6C6A",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#2A2A2A",
+					"name": "Accent 3",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#1A1A1A",
+					"name": "Accent 4",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#FFFFFF",
+					"name": "Accent 5",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#1A1A1A",
+					"name": "Accent 6",
+					"slug": "accent-6"
+				},
+				{
+					"color": "#A0A0A0",
+					"name": "Accent 7",
+					"slug": "accent-7"
+				},
+				{
+					"color": "#9C9B99",
+					"name": "Accent 8",
+					"slug": "accent-8"
+				}
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "swap",
+							"fontFamily": "Inter",
+							"fontStyle": "normal",
+							"fontWeight": "300 800",
+							"src": [
+								"file:./assets/fonts/inter/Inter-Variable.woff2"
+							]
+						},
+						{
+							"fontDisplay": "swap",
+							"fontFamily": "Inter",
+							"fontStyle": "italic",
+							"fontWeight": "300 800",
+							"src": [
+								"file:./assets/fonts/inter/Inter-Variable-Italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Inter\", sans-serif",
+					"name": "Inter",
+					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "swap",
+							"fontFamily": "JetBrains Mono",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"src": [
+								"file:./assets/fonts/jetbrains-mono/JetBrainsMono-Variable.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"JetBrains Mono\", monospace",
+					"name": "JetBrains Mono",
+					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontDisplay": "swap",
+							"fontFamily": "JetBrains Mono",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"src": [
+								"file:./assets/fonts/jetbrains-mono/JetBrainsMono-Variable.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"JetBrains Mono\", monospace",
+					"name": "JetBrains Mono",
+					"slug": "monospace"
+				},
+				{
+					"fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+					"name": "System Sans-Serif",
+					"slug": "system-sans-serif"
+				},
+				{
+					"fontFamily": "Georgia, \"Times New Roman\", Times, serif",
+					"name": "System Serif",
+					"slug": "system-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--accent-1)",
+					"text": "#0D0D0D"
+				},
+				"border": {
+					"radius": "4px"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--contrast)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"border": {
+							"radius": "4px"
+						}
+					}
+				}
+			}
+		}
+	}
+}

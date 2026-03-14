@@ -1,0 +1,1 @@
+import{store as t}from"@wordpress/interactivity";t("twentytwentyseven/back-to-top",{actions:{scrollToTop(){window.scrollTo({top:0,behavior:"smooth"})}},callbacks:{checkVisibility(){const o=t("twentytwentyseven/back-to-top").state,e=window.innerHeight;o.showButton=window.scrollY>e}}});

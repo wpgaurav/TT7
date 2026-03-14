@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "twentytwentyseven/search-modal",
+  "title": "Search Modal",
+  "category": "theme",
+  "description": "A modal overlay with a search form, triggered by a button.",
+  "textdomain": "twentytwentyseven",
+  "supports": {
+    "interactivity": true,
+    "inserter": false
+  },
+  "viewScriptModule": "file:./view.js",
+  "render": "file:./render.php"
+}

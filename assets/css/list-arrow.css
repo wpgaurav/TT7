@@ -1,0 +1,16 @@
+.wp-block-list.is-style-arrow {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.wp-block-list.is-style-arrow li {
+	padding-inline-start: 1.75em;
+	position: relative;
+}
+
+.wp-block-list.is-style-arrow li::before {
+	content: "\2192";
+	color: var(--wp--preset--color--accent-1);
+	position: absolute;
+	inset-inline-start: 0;
+}

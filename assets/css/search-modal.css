@@ -1,0 +1,52 @@
+.tt7-search-modal__overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	background-color: rgba(26, 25, 24, 0.9);
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	padding-block-start: 20vh;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 200ms ease, visibility 200ms ease;
+}
+
+.tt7-search-modal__overlay.is-open {
+	opacity: 1;
+	visibility: visible;
+}
+
+.tt7-search-modal__content {
+	width: min(600px, 90vw);
+}
+
+.tt7-search-modal__close {
+	position: absolute;
+	inset-block-start: var(--wp--preset--spacing--50);
+	inset-inline-end: var(--wp--preset--spacing--50);
+	background: transparent;
+	border: none;
+	color: var(--wp--preset--color--accent-5);
+	font-size: 24px;
+	cursor: pointer;
+}
+
+.tt7-dark-mode-toggle {
+	background: transparent;
+	border: 1.5px solid var(--wp--preset--color--accent-3);
+	border-radius: 50%;
+	width: 40px;
+	height: 40px;
+	font-size: 18px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tt7-search-modal__overlay {
+		transition: none;
+	}
+}

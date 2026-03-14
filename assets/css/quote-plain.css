@@ -1,0 +1,11 @@
+.wp-block-quote.is-style-plain {
+	border: none;
+	padding-inline-start: 0;
+	text-align: center;
+	font-style: italic;
+}
+
+.wp-block-quote.is-style-plain cite {
+	text-align: center;
+	display: block;
+}

@@ -1,0 +1,12 @@
+.wp-block-button.is-style-ghost .wp-block-button__link {
+	background-color: transparent;
+	border: none;
+	color: var(--wp--preset--color--accent-1);
+	padding: 0;
+	text-decoration: underline;
+	text-underline-offset: 0.25em;
+}
+
+.wp-block-button.is-style-ghost .wp-block-button__link:hover {
+	text-decoration: none;
+}

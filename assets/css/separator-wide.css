@@ -1,0 +1,5 @@
+.wp-block-separator.is-style-wide {
+	width: 100%;
+	border-bottom-width: 1px;
+	border-bottom-color: var(--wp--preset--color--accent-3);
+}

@@ -1,0 +1,15 @@
+.tt7-scroll-progress {
+	position: fixed;
+	top: 0;
+	inset-inline-start: 0;
+	height: 3px;
+	background-color: var(--wp--preset--color--accent-1);
+	z-index: 9999;
+	transition: width 100ms ease-out;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.tt7-scroll-progress.is-visible {
+	opacity: 1;
+}

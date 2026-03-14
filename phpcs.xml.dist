@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<ruleset name="Twenty Twenty-Seven">
+	<description>Rules for Twenty Twenty-Seven theme.</description>
+
+	<file>.</file>
+
+	<exclude-pattern>node_modules/*</exclude-pattern>
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<exclude-pattern>interactive/*/build/*</exclude-pattern>
+
+	<rule ref="WordPress-Core"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="twentytwentyseven"/>
+			</property>
+		</properties>
+	</rule>
+
+	<config name="minimum_supported_wp_version" value="7.0"/>
+</ruleset>
