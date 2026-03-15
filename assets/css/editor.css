@@ -1,3 +1,29 @@
 .editor-styles-wrapper {
 	font-family: var(--wp--preset--font-family--body);
 }
+
+.editor-styles-wrapper .tt7-editor-block-placeholder {
+	display: grid;
+	gap: 0.5rem;
+	padding: 1rem 1.25rem;
+	border: 1px solid var(--wp--preset--color--accent-3);
+	border-radius: 16px;
+	background: var(--wp--preset--color--accent-5);
+	box-shadow: var(--wp--preset--shadow--small);
+}
+
+.editor-styles-wrapper .tt7-editor-block-placeholder__title {
+	margin: 0;
+	color: var(--wp--preset--color--contrast);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 700;
+	letter-spacing: 0.01em;
+}
+
+.editor-styles-wrapper .tt7-editor-block-placeholder__description {
+	margin: 0;
+	color: var(--wp--preset--color--accent-2);
+	font-size: var(--wp--preset--font-size--x-small);
+	line-height: 1.5;
+}

@@ -6,7 +6,8 @@
  */
 
 wp_interactivity_state( 'twentytwentyseven/search-modal', array(
-	'isOpen' => false,
+	'isOpen'      => false,
+	'searchQuery' => '',
 ) );
 ?>
 <div
@@ -21,7 +22,12 @@ wp_interactivity_state( 'twentytwentyseven/search-modal', array(
 		class="tt7-search-modal__trigger"
 		type="button"
 	>
-		<span aria-hidden="true">&#128269;</span>
+		<span class="tt7-search-modal__trigger-icon" aria-hidden="true">
+			<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.75"/>
+				<path d="M16 16L21 21" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+			</svg>
+		</span>
 		<span class="screen-reader-text"><?php esc_html_e( 'Search', 'twentytwentyseven' ); ?></span>
 	</button>
 
@@ -49,8 +55,7 @@ wp_interactivity_state( 'twentytwentyseven/search-modal', array(
 					class="tt7-search-modal__input"
 					type="search"
 					name="s"
-					placeholder="<?php esc_attr_e( 'Search&hellip;', 'twentytwentyseven' ); ?>"
-					data-wp-bind--value="state.searchQuery"
+					placeholder="<?php esc_attr_e( 'Search...', 'twentytwentyseven' ); ?>"
 				/>
 				<button type="submit" class="tt7-search-modal__submit">
 					<?php esc_html_e( 'Search', 'twentytwentyseven' ); ?>
@@ -61,7 +66,14 @@ wp_interactivity_state( 'twentytwentyseven/search-modal', array(
 				class="tt7-search-modal__close"
 				type="button"
 				aria-label="<?php esc_attr_e( 'Close search', 'twentytwentyseven' ); ?>"
-			>&times;</button>
+			>
+				<span class="tt7-search-modal__close-icon" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M6 6L18 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+						<path d="M18 6L6 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+					</svg>
+				</span>
+			</button>
 		</div>
 	</div>
 </div>

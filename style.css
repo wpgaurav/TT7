@@ -13,3 +13,37 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: twentytwentyseven
 Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, accessibility-ready
 */
+
+:root {
+	--tt7-control-min-height: 44px;
+}
+
+.wp-block-button__link,
+.wp-block-search__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: var(--tt7-control-min-height);
+}
+
+.tt7-dark-mode-toggle,
+.tt7-search-modal__trigger,
+.tt7-search-modal__close,
+.tt7-back-to-top__button {
+	min-width: var(--tt7-control-min-height);
+	min-height: var(--tt7-control-min-height);
+}
+
+.tt7-header-transparent .wp-block-site-title a,
+.tt7-header-transparent .wp-block-navigation-item__content,
+.tt7-header-transparent .wp-block-navigation__responsive-container-open,
+.tt7-header-transparent .wp-block-navigation__responsive-container-close {
+	color: var(--wp--preset--color--accent-5);
+}
+
+.is-dark-mode .tt7-header-transparent .wp-block-site-title a,
+.is-dark-mode .tt7-header-transparent .wp-block-navigation-item__content,
+.is-dark-mode .tt7-header-transparent .wp-block-navigation__responsive-container-open,
+.is-dark-mode .tt7-header-transparent .wp-block-navigation__responsive-container-close {
+	color: var(--wp--preset--color--contrast);
+}

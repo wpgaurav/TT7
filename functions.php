@@ -11,6 +11,30 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
+ * Get a stable asset version for cache busting.
+ *
+ * @param string $relative_path Relative path from the theme root.
+ * @return string
+ */
+function twentytwentyseven_asset_version( $relative_path ) {
+	$absolute_path = get_theme_file_path( $relative_path );
+
+	if ( file_exists( $absolute_path ) ) {
+		return (string) filemtime( $absolute_path );
+	}
+
+	return wp_get_theme()->get( 'Version' );
+}
+
+/**
+ * Set up theme defaults.
+ */
+function twentytwentyseven_setup() {
+	add_editor_style( 'assets/css/editor.css' );
+}
+add_action( 'after_setup_theme', 'twentytwentyseven_setup' );
+
+/**
  * Register block styles.
  */
 function twentytwentyseven_register_block_styles() {
@@ -90,7 +114,29 @@ function twentytwentyseven_enqueue_block_styles() {
 			'handle' => "twentytwentyseven-{$style}",
 			'src'    => get_theme_file_uri( "assets/css/{$style}.css" ),
 			'path'   => get_theme_file_path( "assets/css/{$style}.css" ),
+			'ver'    => twentytwentyseven_asset_version( "assets/css/{$style}.css" ),
 		);
+		wp_enqueue_block_style( $block, $args );
+	}
+
+	$interactive_block_styles = array(
+		array( 'block' => 'twentytwentyseven/back-to-top',      'style' => 'back-to-top' ),
+		array( 'block' => 'twentytwentyseven/dark-mode-toggle', 'style' => 'dark-mode' ),
+		array( 'block' => 'twentytwentyseven/reading-progress', 'style' => 'reading-progress' ),
+		array( 'block' => 'twentytwentyseven/scroll-progress',  'style' => 'scroll-progress' ),
+		array( 'block' => 'twentytwentyseven/search-modal',     'style' => 'search-modal' ),
+	);
+
+	foreach ( $interactive_block_styles as $block_style ) {
+		$block = $block_style['block'];
+		$style = $block_style['style'];
+		$args  = array(
+			'handle' => "twentytwentyseven-{$style}",
+			'src'    => get_theme_file_uri( "assets/css/{$style}.css" ),
+			'path'   => get_theme_file_path( "assets/css/{$style}.css" ),
+			'ver'    => twentytwentyseven_asset_version( "assets/css/{$style}.css" ),
+		);
+
 		wp_enqueue_block_style( $block, $args );
 	}
 }
@@ -106,6 +152,10 @@ function twentytwentyseven_register_pattern_categories() {
 
 	register_block_pattern_category( 'twentytwentyseven-formats', array(
 		'label' => __( 'Post Formats', 'twentytwentyseven' ),
+	) );
+
+	register_block_pattern_category( 'twentytwentyseven-sections', array(
+		'label' => __( 'Sections', 'twentytwentyseven' ),
 	) );
 }
 add_action( 'init', 'twentytwentyseven_register_pattern_categories' );

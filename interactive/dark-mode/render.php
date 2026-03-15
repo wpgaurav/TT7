@@ -12,6 +12,7 @@ wp_interactivity_state( 'twentytwentyseven/dark-mode', array(
 <div
 	<?php echo get_block_wrapper_attributes(); ?>
 	data-wp-interactive="twentytwentyseven/dark-mode"
+	data-wp-init="callbacks.init"
 	<?php echo wp_interactivity_data_wp_context( array( 'isDark' => false ) ); ?>
 >
 	<button

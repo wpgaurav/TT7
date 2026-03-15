@@ -1,10 +1,37 @@
 .is-dark-mode {
-	--wp--preset--color--base: #121212;
-	--wp--preset--color--contrast: #E0E0E0;
-	--wp--preset--color--accent-2: #A0A0A0;
-	--wp--preset--color--accent-3: #333333;
-	--wp--preset--color--accent-4: #1E1E1E;
-	--wp--preset--color--accent-5: #1A1A1A;
-	--wp--preset--color--accent-7: #F5F2EC;
-	--wp--preset--color--accent-8: #888888;
+	color-scheme: dark;
+	--wp--preset--color--base: #11100f;
+	--wp--preset--color--contrast: #f4efe8;
+	--wp--preset--color--accent-1: #f28a67;
+	--wp--preset--color--accent-2: #b7afa6;
+	--wp--preset--color--accent-3: #3b3530;
+	--wp--preset--color--accent-4: #24201d;
+	--wp--preset--color--accent-5: #181513;
+	--wp--preset--color--accent-6: #0d0b0a;
+	--wp--preset--color--accent-7: #ddd5cc;
+	--wp--preset--color--accent-8: #605953;
+}
+
+.tt7-dark-mode-toggle {
+	min-width: 44px;
+	min-height: 44px;
+	padding: 0.7rem 1rem;
+	border: 1px solid var(--wp--preset--color--accent-3);
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent-5);
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+.tt7-dark-mode-toggle:hover,
+.tt7-dark-mode-toggle:focus-visible {
+	background-color: var(--wp--preset--color--accent-1);
+	border-color: var(--wp--preset--color--accent-1);
+	color: var(--wp--preset--color--accent-5);
+	transform: translateY(-1px);
 }

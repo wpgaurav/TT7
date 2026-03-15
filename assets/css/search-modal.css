@@ -1,3 +1,43 @@
+.tt7-search-modal {
+	display: flex;
+}
+
+.tt7-search-modal__trigger {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	min-height: 44px;
+	padding: 0.75rem;
+	border: 1px solid var(--wp--preset--color--accent-3);
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent-5);
+	color: var(--wp--preset--color--contrast);
+	cursor: pointer;
+	transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+.tt7-search-modal__trigger:hover,
+.tt7-search-modal__trigger:focus-visible {
+	background-color: var(--wp--preset--color--accent-1);
+	border-color: var(--wp--preset--color--accent-1);
+	color: var(--wp--preset--color--accent-5);
+	transform: translateY(-1px);
+}
+
+.tt7-search-modal__trigger-icon,
+.tt7-search-modal__close-icon {
+	inline-size: 1.125rem;
+	block-size: 1.125rem;
+}
+
+.tt7-search-modal__trigger-icon svg,
+.tt7-search-modal__close-icon svg {
+	display: block;
+	inline-size: 100%;
+	block-size: 100%;
+}
+
 .tt7-search-modal__overlay {
 	position: fixed;
 	inset: 0;
@@ -18,35 +58,103 @@
 }
 
 .tt7-search-modal__content {
+	position: relative;
 	width: min(600px, 90vw);
+	padding: var(--wp--preset--spacing--60);
+	border-radius: 24px;
+	background-color: var(--wp--preset--color--base);
+	box-shadow: var(--wp--preset--shadow--large);
+}
+
+.tt7-search-modal__content form {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: var(--wp--preset--spacing--20);
+	align-items: center;
+}
+
+.tt7-search-modal__input {
+	width: 100%;
+	min-height: 56px;
+	padding: 0 1.25rem;
+	border: 1px solid var(--wp--preset--color--accent-3);
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent-5);
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+}
+
+.tt7-search-modal__input::placeholder {
+	color: var(--wp--preset--color--accent-2);
+}
+
+.tt7-search-modal__submit {
+	min-height: 56px;
+	padding: 0 1.5rem;
+	border: 0;
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent-1);
+	color: var(--wp--preset--color--accent-5);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
 }
 
 .tt7-search-modal__close {
 	position: absolute;
 	inset-block-start: var(--wp--preset--spacing--50);
 	inset-inline-end: var(--wp--preset--spacing--50);
-	background: transparent;
-	border: none;
-	color: var(--wp--preset--color--accent-5);
-	font-size: 24px;
-	cursor: pointer;
-}
-
-.tt7-dark-mode-toggle {
-	background: transparent;
-	border: 1.5px solid var(--wp--preset--color--accent-3);
-	border-radius: 50%;
-	width: 40px;
-	height: 40px;
-	font-size: 18px;
-	cursor: pointer;
-	display: flex;
+	display: inline-flex;
 	align-items: center;
 	justify-content: center;
+	width: 44px;
+	height: 44px;
+	background-color: var(--wp--preset--color--accent-5);
+	border: 1px solid var(--wp--preset--color--accent-3);
+	border-radius: 999px;
+	color: var(--wp--preset--color--contrast);
+	cursor: pointer;
+	transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+.tt7-search-modal__close:hover,
+.tt7-search-modal__close:focus-visible,
+.tt7-search-modal__submit:hover,
+.tt7-search-modal__submit:focus-visible {
+	background-color: var(--wp--preset--color--accent-1);
+	border-color: var(--wp--preset--color--accent-1);
+	color: var(--wp--preset--color--accent-5);
+	transform: translateY(-1px);
+}
+
+.tt7-search-modal__close:focus-visible,
+.tt7-search-modal__input:focus-visible,
+.tt7-search-modal__submit:focus-visible,
+.tt7-search-modal__trigger:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent-1);
+	outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
+
 	.tt7-search-modal__overlay {
 		transition: none;
+	}
+
+	.tt7-search-modal__close,
+	.tt7-search-modal__submit,
+	.tt7-search-modal__trigger {
+		transition: none;
+	}
+}
+
+@media (max-width: 600px) {
+
+	.tt7-search-modal__content {
+		padding: var(--wp--preset--spacing--50);
+	}
+
+	.tt7-search-modal__content form {
+		grid-template-columns: 1fr;
 	}
 }

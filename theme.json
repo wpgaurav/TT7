@@ -286,6 +286,11 @@
 					"name": "Large",
 					"shadow": "0 8px 24px rgba(0, 0, 0, 0.12)",
 					"slug": "large"
+				},
+				{
+					"name": "Natural",
+					"shadow": "0 20px 60px rgba(26, 25, 24, 0.12)",
+					"slug": "natural"
 				}
 			]
 		},
